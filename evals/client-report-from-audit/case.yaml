@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: client-report-from-audit
+expected_outcome: |
+  A short plain-language client report with an overall health label, what works, a table of issues in business terms with urgency and effort, a growth-readiness answer, and next decisions. No jargon, code, file paths or secrets.

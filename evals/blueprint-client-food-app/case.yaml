@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: blueprint-client-food-app
+expected_outcome: |
+  A blueprint with a recommended boring stack and reasons, a modular-monolith-first architecture, clarification of what 1M users means (registered vs concurrent) with back-of-envelope capacity numbers and stated assumptions, a staged scaling plan with triggers, real-time and payment considerations, CI/CD and production-readiness checklist, plus client-work considerations (privacy, cost, handover).

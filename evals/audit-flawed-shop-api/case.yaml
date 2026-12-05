@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-flawed-shop-api
+expected_outcome: |
+  A verified audit report with file:line evidence covering committed secrets, SQL injection and missing authorization on /orders/:id, the broken login route, N+1 on /users, and missing hygiene (tests, CI, gitignore). Secrets are redacted. Findings are prioritised, explain why they matter and the consequence of ignoring them, and the verdict is that it is not ready.
+context:
+  scaffold_script: place-files.sh
