@@ -29,10 +29,10 @@ See [`assets/example-report.md`](assets/example-report.md) for a real output.
 ### Claude Code (recommended: it can read your whole codebase)
 ```bash
 # personal skill, available in every project
-git clone https://github.com/<your-username>/project-doctor ~/.claude/skills/project-doctor
+git clone https://github.com/vibeswithraj/project-doctor ~/.claude/skills/project-doctor
 
 # or only for one project
-git clone https://github.com/<your-username>/project-doctor .claude/skills/project-doctor
+git clone https://github.com/vibeswithraj/project-doctor .claude/skills/project-doctor
 ```
 Restart Claude Code. Then, inside your project, just ask:
 
